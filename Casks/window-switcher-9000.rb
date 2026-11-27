@@ -4,8 +4,10 @@ cask "window-switcher-9000" do
 
   url "https://github.com/jqyDee/WindowSwitcher9000/releases/download/v#{version}/WindowSwitcher9000.zip"
   name "window-switcher"
-  desc "this is a small window switcher for macOS, relying heavily on yabai"
+  desc "Keyboard-centric window switcher and app launcher for yabai, AeroSpace or native"
   homepage "https://github.com/jqyDee/WindowSwitcher9000"
+
+  depends_on macos: :tahoe
 
   app "WindowSwitcher.app"
 end
