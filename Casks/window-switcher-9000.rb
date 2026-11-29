@@ -1,6 +1,6 @@
 cask "window-switcher-9000" do
-  version "2.4.1"
-  sha256 "ff9064ef98c8cce3f73361ea01119e7d0dd093e729a1125a5679b649bc68374c"
+  version "2.4.2"
+  sha256 "dee3550ea54b27df24ebc725fa8fbab4171bf3c16d1bdfd75c4aaa1e24af4e3d"
 
   url "https://github.com/jqyDee/WindowSwitcher9000/releases/download/v#{version}/WindowSwitcher9000.zip"
   name "window-switcher"
